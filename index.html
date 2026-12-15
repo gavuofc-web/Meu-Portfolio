@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>João Gabriel — Portfólio e jornada</title>
+  <meta name="description" content="Portfólio de João Gabriel: um jovem iniciante em programação mostrando sua evolução, projetos e aprendizados." />
+  <meta name="theme-color" content="#07080d" />
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Cdefs%3E%3ClinearGradient id='g' x1='0' y1='0' x2='1' y2='1'%3E%3Cstop offset='0' stop-color='%238b7bff'/%3E%3Cstop offset='1' stop-color='%2335d6e8'/%3E%3C/linearGradient%3E%3C/defs%3E%3Crect width='64' height='64' rx='16' fill='url(%23g)'/%3E%3Ctext x='32' y='43' font-family='Arial' font-weight='700' font-size='30' text-anchor='middle' fill='%2307080d'%3EJ%3C/text%3E%3C/svg%3E" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="aurora" aria-hidden="true"><span></span><span></span><span></span></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+  <div class="progress" aria-hidden="true"></div>
+
+  <header class="nav" id="nav">
+    <a class="brand" href="#top" aria-label="Início">
+      <span class="brand-mark">J</span><span class="brand-name" data-bind="name"></span>
+    </a>
+    <nav aria-label="Principal">
+      <a href="#sobre">Sobre</a>
+      <a href="#jornada">Jornada</a>
+      <a href="#projetos">Projetos</a>
+      <a href="#habilidades">Habilidades</a>
+      <a href="#devlog">Diário</a>
+      <a href="#contato" class="nav-cta">Contato</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero">
+      <div class="container">
+        <p class="pill reveal"><span class="dot"></span><span data-bind="status"></span></p>
+        <h1 class="hero-title" id="heroTitle" aria-label=""></h1>
+        <p class="hero-intro reveal" data-bind="intro" style="--d:.5s"></p>
+        <div class="hero-actions reveal" style="--d:.65s">
+          <a class="btn btn-primary" href="#jornada">Ver minha jornada</a>
+          <a class="btn btn-ghost" href="#projetos">Projetos</a>
+        </div>
+      </div>
+      <a class="scroll-hint" href="#sobre" aria-label="Rolar para baixo"><span></span></a>
+    </section>
+
+    <section class="section" id="sobre">
+      <div class="container grid-2">
+        <div>
+          <p class="eyebrow reveal">Sobre mim</p>
+          <h2 class="reveal">Quem está por trás do código</h2>
+        </div>
+        <div>
+          <div id="aboutText" class="prose"></div>
+          <ul id="interests" class="chips reveal"></ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="jornada">
+      <div class="container">
+        <p class="eyebrow reveal">Jornada</p>
+        <h2 class="reveal">Minha evolução, passo a passo</h2>
+        <p class="lead reveal">Cada marco é parte do caminho. Nada aqui é só resultado final.</p>
+        <ol class="timeline" id="timeline">
+          <div class="timeline-line"><div class="timeline-fill" id="timelineFill"></div></div>
+        </ol>
+      </div>
+    </section>
+
+    <section class="section" id="projetos">
+      <div class="container">
+        <p class="eyebrow reveal">Projetos</p>
+        <h2 class="reveal">O que eu já construí</h2>
+        <div class="cards" id="projects"></div>
+      </div>
+    </section>
+
+    <section class="section" id="habilidades">
+      <div class="container">
+        <p class="eyebrow reveal">Habilidades</p>
+        <h2 class="reveal">O que estou aprendendo</h2>
+        <p class="lead reveal">Os níveis mostram onde estou hoje. A ideia é ver essas barras crescerem com o tempo.</p>
+        <div class="skills" id="skills"></div>
+      </div>
+    </section>
+
+    <section class="section" id="devlog">
+      <div class="container">
+        <p class="eyebrow reveal">Diário de desenvolvimento</p>
+        <h2 class="reveal">Erros, descobertas e aprendizados</h2>
+        <div class="posts" id="posts"></div>
+      </div>
+    </section>
+
+    <section class="section contact" id="contato">
+      <div class="container">
+        <p class="eyebrow reveal">Contato</p>
+        <h2 class="reveal">Vamos conversar?</h2>
+        <p class="lead reveal" id="contactText"></p>
+        <div class="contact-links reveal" id="contactLinks"></div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <span>© <span id="year"></span> <span data-bind="fullName"></span></span>
+      <span class="muted">Feito com código, curiosidade e muitos erros.</span>
+    </div>
+  </footer>
+
+  <script src="content.js"></script>
+  <script src="main.js"></script>
+</body>
+</html>
